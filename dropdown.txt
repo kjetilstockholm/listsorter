@@ -1,4 +1,4 @@
- Tredje_1.csv, Tredje 1 - deadline 6 dec
+ Tredje_1.csv, Tredje 1 - deadline 13 dec
 ,--- gamla listor ---
 1_(98-99).csv, Lista #1 (1998-1999)
 2_(96-97).csv, Lista #2 (1996-1997)
