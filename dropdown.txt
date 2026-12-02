@@ -1,4 +1,4 @@
- Uppsamling_2.csv, Uppsamling andra omgången - deadline 29 nov
+ Tredje_1.csv, Tredje 1 - deadline 6 dec
 ,--- gamla listor ---
 1_(98-99).csv, Lista #1 (1998-1999)
 2_(96-97).csv, Lista #2 (1996-1997)
@@ -33,3 +33,5 @@ Andra_omg_5_av_8.csv, Andra omgången 5/8
 Andra_omg_6_av_8.csv, Andra omgången 6/8
 Andra_omg_7_av_8.csv, Andra omgången 7/8
 Andra_omg_8.csv, Andra omgången 8/8
+,--- Uppsamling ---
+Uppsamling_2.csv, Uppsamling andra omgången
